@@ -1,0 +1,44 @@
+# Environment variables — never commit your API keys
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+*.pyc
+# Logs
+*.log
+logs/
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Machine Learning & Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Local Database & Data Dumps
+*.sqlite3
+*.csv
